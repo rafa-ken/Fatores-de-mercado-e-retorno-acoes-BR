@@ -23,3 +23,8 @@ Testar se fatores simples (momentum, volatilidade, liquidez) têm poder preditiv
 - Não considera custos de transação, slippage, ou restrições operacionais.
 - Possível survivorship bias se tickers fixos forem usados sem ajustar mudanças no universo.
 - Modelo simples — objetivo é prova de conceito (research), não produção.
+
+## Cloncusão
+Neste projeto, foi implementado um pipeline quantitativo completo para o mercado acionário brasileiro, utilizando fatores técnicos e uma estratégia cross-sectional em regime walk-forward. Os resultados mostraram que, no horizonte diário e para o conjunto de ativos analisado, a estratégia não apresentou evidência de edge consistente, com desempenho inferior ao benchmark em alguns períodos.
+
+Esse resultado reforça a dificuldade de prever retornos de curto prazo e destaca a importância de testes rigorosos e avaliação crítica de hipóteses em pesquisa quantitativa. O projeto cumpre seu objetivo como prova de conceito e fornece uma base sólida para extensões futuras, como a ampliação do universo de ativos, o uso de horizontes de previsão mais longos e a inclusão de ajustes operacionais.
